@@ -8,8 +8,8 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 ## [8.48.0] - 2026-12-16
 
 ### Changed
-
 - Update parent from 15.1.0 to 15.1.1
+- update jeap-spring-boot-security-client-starter from 25.48.0 to 25.49.0
 
 ## [8.47.0] - 2026-12-15
 
